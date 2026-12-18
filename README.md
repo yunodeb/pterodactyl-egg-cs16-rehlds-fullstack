@@ -95,6 +95,27 @@ game version
 - Reinstalling the server may retrieve newer component versions.
 - Back up existing configurations before reinstalling.
 
+## Credits & Acknowledgements
+
+This Egg relies on the following open-source projects and their respective developers:
+
+- [ReHLDS](https://github.com/rehlds/ReHLDS)
+- [ReGameDLL_CS](https://github.com/rehlds/ReGameDLL_CS)
+- [MetaMod-R](https://github.com/rehlds/Metamod-R)
+- [AMX Mod X](https://www.amxmodx.org/)
+- [ReAPI](https://github.com/rehlds/ReAPI)
+- [ReUnion](https://github.com/rehlds/ReUnion)
+- [ReChecker](https://github.com/rehlds/rechecker)
+- [WHBlocker](https://github.com/3bdulrahmanOthman/WHBlocker-v1.5.697-backup)
+- [ReAuthCheck](https://github.com/3bdulrahmanOthman/ReAuthCheck-v0.1.6-backup)
+- [ReVoice](https://github.com/rehlds/ReVoice)
+- [ReSemiclip](https://github.com/rehlds/resemiclip)
+- [HitBox Fix](https://github.com/Garey27/hitbox_fixer)
+
+Special thanks to all the developers and contributors who maintain these projects and make this server stack possible.
+
+This Pterodactyl Egg is an independent integration project and is not officially affiliated with the developers of the components listed above.
+
 ## License
 
 MIT License.
